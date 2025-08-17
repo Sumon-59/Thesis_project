@@ -1,0 +1,21 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+.venv*/
+
+# Project artifacts (do NOT publish)
+offchain_storage/       # encrypted blobs
+keys/                   # RSA private keys + wrapped_keys.json
+offchain_index.db       # local index DB
+results/                # benchmark CSVs/PNGs
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pycryptodome
+python-multipart
+httpx
+pytest
